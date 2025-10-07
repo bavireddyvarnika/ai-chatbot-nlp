@@ -1,4 +1,6 @@
-# AI Chatbot
+# AI Chatbot using NLP
+Customized version by Varnika Bavireddy  
+Built with TensorFlow, NLP, and intents.json training data.
 This is my Artificial Intelligence Assignment.
 
 In this Assignment I build an AI contextual Chatbot using the tensorflow and tflearn library
